@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>포트폴리오 - 코딩알려주는 누나</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'pink-maroon': '#8B1538',
+                        'soft-pink': '#F8E8EA'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navigation -->
+    <nav class="bg-pink-maroon shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-white text-xl font-bold hover:text-pink-200 transition duration-300">
+                        코딩알려주는 누나
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="index.html" class="text-white hover:bg-pink-700 px-3 py-2 rounded-md text-sm font-medium transition duration-300">홈</a>
+                        <a href="index.html#about" class="text-white hover:bg-pink-700 px-3 py-2 rounded-md text-sm font-medium transition duration-300">소개</a>
+                        <a href="index.html#experience" class="text-white hover:bg-pink-700 px-3 py-2 rounded-md text-sm font-medium transition duration-300">경력</a>
+                        <a href="index.html#contact" class="text-white hover:bg-pink-700 px-3 py-2 rounded-md text-sm font-medium transition duration-300">연락처</a>
+                        <a href="portfolio.html" class="text-pink-200 bg-pink-700 px-3 py-2 rounded-md text-sm font-medium">포트폴리오</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-white hover:text-gray-300 focus:outline-none focus:text-gray-300">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-pink-800">
+                <a href="index.html" class="text-white hover:bg-pink-700 block px-3 py-2 rounded-md text-base font-medium">홈</a>
+                <a href="index.html#about" class="text-white hover:bg-pink-700 block px-3 py-2 rounded-md text-base font-medium">소개</a>
+                <a href="index.html#experience" class="text-white hover:bg-pink-700 block px-3 py-2 rounded-md text-base font-medium">경력</a>
+                <a href="index.html#contact" class="text-white hover:bg-pink-700 block px-3 py-2 rounded-md text-base font-medium">연락처</a>
+                <a href="portfolio.html" class="text-pink-200 bg-pink-700 block px-3 py-2 rounded-md text-base font-medium">포트폴리오</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-16 hero-gradient min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="text-center">
+                <h1 class="text-5xl lg:text-7xl font-bold hero-title mb-6">
+                    포트폴리오
+                </h1>
+                <p class="text-xl lg:text-2xl text-gray-700 max-w-3xl mx-auto mb-8">
+                    제가 개발한 프로젝트들과 기술 스택을 소개합니다
+                </p>
+                <div class="flex justify-center space-x-4">
+                    <a href="#projects" class="btn-primary text-white px-8 py-3 rounded-lg font-semibold">
+                        프로젝트 보기
+                    </a>
+                    <a href="#skills" class="btn-secondary px-8 py-3 rounded-lg font-semibold">
+                        기술 스택
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">기술 스택</h2>
+                <p class="text-xl text-gray-600">제가 사용하는 주요 기술들입니다</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Frontend Skills -->
+                <div class="card-hover bg-soft-pink rounded-2xl p-8">
+                    <div class="text-center">
+                        <div class="icon-container w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-html5 text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">프론트엔드</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-700">HTML5</span>
+                                <div class="w-32 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-pink-maroon h-2 rounded-full" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-700">CSS3</span>
+                                <div class="w-32 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-pink-maroon h-2 rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-700">JavaScript</span>
+                                <div class="w-32 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-pink-maroon h-2 rounded-full" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-700">React</span>
+                                <div class="w-32 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-pink-maroon h-2 rounded-full" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-700">Vue.js</span>
+                                <div class="w-32 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-pink-maroon h-2 rounded-full" style="width: 75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend Skills -->
+                <div class="card-hover bg-soft-pink rounded-2xl p-8">
+                    <div class="text-center">
+                        <div class="icon-container w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-server text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">백엔드 & 도구</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-700">Node.js</span>
+                                <div class="w-32 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-pink-maroon h-2 rounded-full" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-700">Git</span>
+                                <div class="w-32 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-pink-maroon h-2 rounded-full" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-700">Figma</span>
+                                <div class="w-32 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-pink-maroon h-2 rounded-full" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-700">VS Code</span>
+                                <div class="w-32 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-pink-maroon h-2 rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-700">Docker</span>
+                                <div class="w-32 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-pink-maroon h-2 rounded-full" style="width: 60%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="card-hover bg-soft-pink rounded-2xl p-8">
+                    <div class="text-center">
+                        <div class="icon-container w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-users text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">소프트 스킬</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-700">팀워크</span>
+                                <div class="w-32 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-pink-maroon h-2 rounded-full" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-700">커뮤니케이션</span>
+                                <div class="w-32 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-pink-maroon h-2 rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-700">문제 해결</span>
+                                <div class="w-32 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-pink-maroon h-2 rounded-full" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-700">교육/멘토링</span>
+                                <div class="w-32 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-pink-maroon h-2 rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-gray-700">적응력</span>
+                                <div class="w-32 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-pink-maroon h-2 rounded-full" style="width: 88%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">프로젝트</h2>
+                <p class="text-xl text-gray-600">제가 참여한 주요 프로젝트들입니다</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Project 1: Baedal Minjok Vietnam -->
+                <div class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-pink-200 to-pink-300 flex items-center justify-center">
+                        <i class="fas fa-motorcycle text-6xl text-pink-maroon"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">배달의 민족 베트남</h3>
+                        <p class="text-pink-maroon font-semibold text-lg mb-4">프론트엔드 개발자</p>
+                        <p class="text-gray-600 mb-6">
+                            베트남 시장을 위한 배달 플랫폼의 프론트엔드 개발을 담당했습니다. 
+                            사용자 경험을 최우선으로 고려한 반응형 웹 애플리케이션을 개발하고, 
+                            다국어 지원 및 현지화 작업을 진행했습니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">React</span>
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">JavaScript</span>
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">CSS3</span>
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">i18n</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <button class="btn-primary text-white px-6 py-2 rounded-lg font-semibold text-sm">
+                                자세히 보기
+                            </button>
+                            <button class="btn-secondary px-6 py-2 rounded-lg font-semibold text-sm">
+                                GitHub
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Education Platform -->
+                <div class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-blue-200 to-blue-300 flex items-center justify-center">
+                        <i class="fas fa-graduation-cap text-6xl text-blue-600"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">금융 교육 플랫폼</h3>
+                        <p class="text-pink-maroon font-semibold text-lg mb-4">교육팀 강사 & 개발자</p>
+                        <p class="text-gray-600 mb-6">
+                            호주국제은행에서 금융 교육을 위한 온라인 플랫폼을 개발했습니다. 
+                            복잡한 금융 개념을 이해하기 쉽게 설명하는 인터랙티브한 학습 도구를 만들었습니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">Vue.js</span>
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">Node.js</span>
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">MongoDB</span>
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">교육 설계</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <button class="btn-primary text-white px-6 py-2 rounded-lg font-semibold text-sm">
+                                자세히 보기
+                            </button>
+                            <button class="btn-secondary px-6 py-2 rounded-lg font-semibold text-sm">
+                                데모
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Personal Portfolio -->
+                <div class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-green-200 to-green-300 flex items-center justify-center">
+                        <i class="fas fa-user text-6xl text-green-600"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">개인 포트폴리오 웹사이트</h3>
+                        <p class="text-pink-maroon font-semibold text-lg mb-4">풀스택 개발자</p>
+                        <p class="text-gray-600 mb-6">
+                            개인 브랜딩을 위한 포트폴리오 웹사이트를 개발했습니다. 
+                            모던한 디자인과 반응형 레이아웃을 적용하여 다양한 기기에서 최적화된 경험을 제공합니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">HTML5</span>
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">CSS3</span>
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">JavaScript</span>
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">Tailwind CSS</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <button class="btn-primary text-white px-6 py-2 rounded-lg font-semibold text-sm">
+                                현재 사이트
+                            </button>
+                            <button class="btn-secondary px-6 py-2 rounded-lg font-semibold text-sm">
+                                GitHub
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Study Group Platform -->
+                <div class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-purple-200 to-purple-300 flex items-center justify-center">
+                        <i class="fas fa-users text-6xl text-purple-600"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">코딩 스터디 플랫폼</h3>
+                        <p class="text-pink-maroon font-semibold text-lg mb-4">프로젝트 리더 & 개발자</p>
+                        <p class="text-gray-600 mb-6">
+                            코딩 학습자들을 위한 스터디 그룹 관리 플랫폼을 개발했습니다. 
+                            스터디 일정 관리, 과제 제출, 멘토링 기능 등을 포함한 통합 솔루션입니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">React</span>
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">Firebase</span>
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">Material-UI</span>
+                            <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">프로젝트 관리</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <button class="btn-primary text-white px-6 py-2 rounded-lg font-semibold text-sm">
+                                자세히 보기
+                            </button>
+                            <button class="btn-secondary px-6 py-2 rounded-lg font-semibold text-sm">
+                                데모
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section class="py-20 bg-pink-maroon">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-4">함께 프로젝트를 시작해볼까요?</h2>
+            <p class="text-xl text-pink-100 max-w-3xl mx-auto mb-8">
+                새로운 도전과 성장을 위한 프로젝트에 참여하고 싶습니다. 
+                언제든 연락주세요!
+            </p>
+            <div class="flex justify-center space-x-4">
+                <a href="index.html#contact" class="btn-primary text-white px-8 py-3 rounded-lg font-semibold">
+                    연락하기
+                </a>
+                <a href="index.html" class="btn-secondary px-8 py-3 rounded-lg font-semibold">
+                    홈으로 돌아가기
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-400">&copy; 2024 코딩알려주는 누나. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

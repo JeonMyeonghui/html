@@ -1,0 +1,345 @@
+/* Custom CSS for 코딩알려주는 누나 Portfolio */
+
+/* Custom color variables */
+:root {
+    --pink-maroon: #8B1538;
+    --soft-pink: #F8E8EA;
+    --pink-700: #B91C5C;
+    --pink-800: #9D174D;
+    --pink-100: #FCE7F3;
+    --pink-200: #FBCFE8;
+    --pink-300: #F9A8D4;
+}
+
+/* Base styles */
+* {
+    transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+}
+
+/* Custom animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes ripple-animation {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes pulse-glow {
+    0%, 100% {
+        box-shadow: 0 0 5px rgba(139, 21, 56, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(139, 21, 56, 0.6);
+    }
+}
+
+/* Animation classes */
+.animate-fade-in {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Ripple effect */
+.ripple {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(0);
+    animation: ripple-animation 0.6s linear;
+    pointer-events: none;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--pink-maroon);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #6B0F2A;
+}
+
+/* Navigation styles */
+.navbar-scroll {
+    background-color: rgba(139, 21, 56, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+/* Hero section styles */
+.hero-gradient {
+    background: linear-gradient(135deg, var(--soft-pink) 0%, #ffffff 100%);
+}
+
+.hero-title {
+    background: linear-gradient(135deg, var(--pink-maroon) 0%, #B91C5C 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Profile card styles */
+.profile-card {
+    background: linear-gradient(135deg, #FCE7F3 0%, #F9A8D4 100%);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    transition: all 0.5s ease;
+}
+
+.profile-card:hover {
+    transform: rotate(0deg) scale(1.05);
+    box-shadow: 0 35px 70px -12px rgba(0, 0, 0, 0.35);
+}
+
+.profile-inner {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+/* Decorative elements */
+.decorative-element {
+    position: absolute;
+    border-radius: 50%;
+    animation: float 3s ease-in-out infinite;
+}
+
+.decorative-yellow {
+    background: linear-gradient(135deg, #FDE047 0%, #F59E0B 100%);
+    animation-delay: 0s;
+}
+
+.decorative-blue {
+    background: linear-gradient(135deg, #60A5FA 0%, #3B82F6 100%);
+    animation-delay: 1.5s;
+}
+
+/* Card hover effects */
+.card-hover {
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.15);
+}
+
+/* Button styles */
+.btn-primary {
+    background: linear-gradient(135deg, var(--pink-maroon) 0%, var(--pink-700) 100%);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px -5px rgba(139, 21, 56, 0.4);
+}
+
+.btn-secondary {
+    border: 2px solid var(--pink-maroon);
+    color: var(--pink-maroon);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-secondary:hover {
+    background: var(--pink-maroon);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px -5px rgba(139, 21, 56, 0.4);
+}
+
+/* Form styles */
+.form-input {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.form-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Section animations */
+.section-fade {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.7s ease;
+}
+
+.section-fade.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Typing animation */
+.typing-cursor {
+    border-right: 2px solid var(--pink-maroon);
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 50% { border-color: var(--pink-maroon); }
+    51%, 100% { border-color: transparent; }
+}
+
+/* Mobile menu styles */
+.mobile-menu {
+    background: linear-gradient(135deg, var(--pink-800) 0%, var(--pink-700) 100%);
+    backdrop-filter: blur(10px);
+}
+
+/* Contact section styles */
+.contact-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Icon styles */
+.icon-container {
+    background: linear-gradient(135deg, var(--pink-maroon) 0%, var(--pink-700) 100%);
+    transition: all 0.3s ease;
+}
+
+.icon-container:hover {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 10px 25px -5px rgba(139, 21, 56, 0.4);
+}
+
+/* Skill tags */
+.skill-tag {
+    background: var(--pink-100);
+    color: var(--pink-maroon);
+    transition: all 0.3s ease;
+}
+
+.skill-tag:hover {
+    background: var(--pink-maroon);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Parallax effect */
+.parallax-element {
+    transition: transform 0.1s ease-out;
+}
+
+/* Loading animation */
+.loading-spinner {
+    width: 20px;
+    height: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top: 2px solid white;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+        line-height: 1.2;
+    }
+    
+    .profile-card {
+        transform: rotate(0deg);
+    }
+    
+    .decorative-element {
+        display: none;
+    }
+}
+
+@media (max-width: 640px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .section-fade {
+        transform: translateY(20px);
+    }
+}
+
+/* Print styles */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    body {
+        background: white !important;
+        color: black !important;
+    }
+    
+    .hero-gradient {
+        background: white !important;
+    }
+}

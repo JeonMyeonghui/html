@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>코딩알려주는 누나 - 포트폴리오</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'pink-maroon': '#8B1538',
+                        'soft-pink': '#F8E8EA'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navigation -->
+    <nav class="bg-pink-maroon shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <h1 class="text-white text-xl font-bold">코딩알려주는 누나</h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="text-white hover:bg-pink-700 px-3 py-2 rounded-md text-sm font-medium transition duration-300">홈</a>
+                        <a href="#about" class="text-white hover:bg-pink-700 px-3 py-2 rounded-md text-sm font-medium transition duration-300">소개</a>
+                        <a href="#experience" class="text-white hover:bg-pink-700 px-3 py-2 rounded-md text-sm font-medium transition duration-300">경력</a>
+                        <a href="#contact" class="text-white hover:bg-pink-700 px-3 py-2 rounded-md text-sm font-medium transition duration-300">연락처</a>
+                        <a href="portfolio.html" class="text-pink-200 hover:bg-pink-700 px-3 py-2 rounded-md text-sm font-medium transition duration-300">포트폴리오</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-white hover:text-gray-300 focus:outline-none focus:text-gray-300">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-pink-800">
+                <a href="#home" class="text-white hover:bg-pink-700 block px-3 py-2 rounded-md text-base font-medium">홈</a>
+                <a href="#about" class="text-white hover:bg-pink-700 block px-3 py-2 rounded-md text-base font-medium">소개</a>
+                <a href="#experience" class="text-white hover:bg-pink-700 block px-3 py-2 rounded-md text-base font-medium">경력</a>
+                <a href="#contact" class="text-white hover:bg-pink-700 block px-3 py-2 rounded-md text-base font-medium">연락처</a>
+                <a href="portfolio.html" class="text-pink-200 hover:bg-pink-700 block px-3 py-2 rounded-md text-base font-medium">포트폴리오</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-16 hero-gradient min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Text Content -->
+                <div class="space-y-8">
+                    <div class="space-y-4">
+                        <h2 class="text-4xl lg:text-6xl font-bold hero-title leading-tight">
+                            스터디장은<br>
+                            <span class="text-5xl lg:text-7xl">누구인가?</span>
+                        </h2>
+                        <h3 class="text-3xl lg:text-4xl font-bold text-pink-maroon">
+                            코딩알려주는 누나
+                        </h3>
+                    </div>
+                    
+                    <div class="space-y-4 text-lg text-gray-700">
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-briefcase text-pink-maroon text-xl"></i>
+                            <span>전) 배달의 민족 베트남 프론트엔드 개발자</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-chalkboard-teacher text-pink-maroon text-xl"></i>
+                            <span>전) 호주국제은행 교육팀 강사</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-user text-pink-maroon text-xl"></i>
+                            <span>MBTI: ESFP</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-map-marker-alt text-pink-maroon text-xl"></i>
+                            <span>최근 간 여행지: 제주도</span>
+                        </div>
+                    </div>
+
+                    <div class="flex space-x-4">
+                        <a href="portfolio.html" class="btn-primary text-white px-8 py-3 rounded-lg font-semibold">
+                            포트폴리오 보기
+                        </a>
+                        <a href="#contact" class="btn-secondary px-8 py-3 rounded-lg font-semibold">
+                            연락하기
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Profile Image -->
+                <div class="flex justify-center lg:justify-end">
+                    <div class="relative">
+                        <div class="w-80 h-96 profile-card rounded-2xl shadow-2xl transform rotate-3">
+                            <div class="absolute inset-4 profile-inner rounded-xl shadow-lg flex items-center justify-center">
+                                <div class="text-center space-y-4">
+                                    <div class="w-48 h-48 bg-gradient-to-br from-pink-100 to-pink-200 rounded-full mx-auto flex items-center justify-center">
+                                        <i class="fas fa-user text-6xl text-pink-maroon"></i>
+                                    </div>
+                                    <p class="text-pink-maroon font-semibold text-lg">프로필 사진</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Decorative elements -->
+                        <div class="decorative-element decorative-yellow absolute -top-4 -right-4 w-8 h-8"></div>
+                        <div class="decorative-element decorative-blue absolute -bottom-4 -left-4 w-6 h-6"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">안녕하세요! 👋</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    열정적인 개발자이자 교육자로서, 코딩의 즐거움을 함께 나누고 싶습니다.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-8 bg-soft-pink rounded-2xl card-hover">
+                    <div class="icon-container w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-code text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">프론트엔드 개발</h3>
+                    <p class="text-gray-600">React, Vue.js, JavaScript를 활용한 사용자 친화적인 웹 애플리케이션 개발</p>
+                </div>
+
+                <div class="text-center p-8 bg-soft-pink rounded-2xl card-hover">
+                    <div class="icon-container w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-graduation-cap text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">교육 경험</h3>
+                    <p class="text-gray-600">호주국제은행에서의 교육팀 강사 경험으로 체계적인 학습 방법론 보유</p>
+                </div>
+
+                <div class="text-center p-8 bg-soft-pink rounded-2xl card-hover">
+                    <div class="icon-container w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-heart text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">ESFP 성격</h3>
+                    <p class="text-gray-600">활발하고 사교적인 성격으로 즐겁고 효과적인 학습 환경을 만들어갑니다</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">경력 & 경험</h2>
+                <p class="text-xl text-gray-600">다양한 분야에서 쌓아온 풍부한 경험</p>
+            </div>
+
+            <div class="space-y-8">
+                <!-- Baedal Minjok Experience -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 card-hover">
+                    <div class="flex items-start space-x-6">
+                        <div class="icon-container w-16 h-16 rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-motorcycle text-white text-2xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-2">배달의 민족 베트남</h3>
+                            <p class="text-pink-maroon font-semibold text-lg mb-3">프론트엔드 개발자</p>
+                            <p class="text-gray-600 text-lg leading-relaxed">
+                                베트남 시장을 위한 배달 플랫폼의 프론트엔드 개발을 담당했습니다. 
+                                사용자 경험을 최우선으로 고려한 반응형 웹 애플리케이션을 개발하고, 
+                                다국어 지원 및 현지화 작업을 진행했습니다.
+                            </p>
+                            <div class="mt-4 flex flex-wrap gap-2">
+                                <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">React</span>
+                                <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">JavaScript</span>
+                                <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">CSS3</span>
+                                <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">HTML5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education Experience -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 card-hover">
+                    <div class="flex items-start space-x-6">
+                        <div class="icon-container w-16 h-16 rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-university text-white text-2xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-2">호주국제은행</h3>
+                            <p class="text-pink-maroon font-semibold text-lg mb-3">교육팀 강사</p>
+                            <p class="text-gray-600 text-lg leading-relaxed">
+                                금융 분야 전문 교육을 담당하며, 복잡한 금융 개념을 이해하기 쉽게 설명하는 
+                                강의를 진행했습니다. 다양한 연령대와 배경의 학습자들을 대상으로 
+                                효과적인 교육 방법론을 개발하고 적용했습니다.
+                            </p>
+                            <div class="mt-4 flex flex-wrap gap-2">
+                                <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">교육 설계</span>
+                                <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">강의</span>
+                                <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">커리큘럼 개발</span>
+                                <span class="skill-tag px-3 py-1 rounded-full text-sm font-medium">멘토링</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-pink-maroon">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-4">함께 배워요! 💻</h2>
+                <p class="text-xl text-pink-100 max-w-3xl mx-auto">
+                    코딩에 대한 궁금한 점이나 함께 스터디하고 싶으시다면 언제든 연락주세요!
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <i class="fas fa-envelope text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-semibold text-lg">이메일</h3>
+                            <p class="text-pink-100">coding.nuna@example.com</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <i class="fab fa-github text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-semibold text-lg">GitHub</h3>
+                            <p class="text-pink-100">github.com/coding-nuna</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                            <i class="fab fa-linkedin text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-semibold text-lg">LinkedIn</h3>
+                            <p class="text-pink-100">linkedin.com/in/coding-nuna</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-card rounded-2xl p-8">
+                    <h3 class="text-white text-2xl font-bold mb-6">메시지 보내기</h3>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="이름" class="form-input w-full px-4 py-3 rounded-lg">
+                        <input type="email" placeholder="이메일" class="form-input w-full px-4 py-3 rounded-lg">
+                        <textarea placeholder="메시지" rows="4" class="form-input w-full px-4 py-3 rounded-lg resize-none"></textarea>
+                        <button type="submit" class="w-full bg-white text-pink-maroon py-3 rounded-lg font-semibold hover:bg-pink-100 transition duration-300">
+                            메시지 전송
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-400">&copy; 2024 코딩알려주는 누나. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
